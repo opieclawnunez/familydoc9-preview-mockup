@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Dr. Manuel Nunez — board-certified family physician with over 20 years of military medical experience." />
+  <title>About — The Family Doc</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="bg-sky-50 text-slate-800 antialiased">
+
+  <nav class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur border-b border-sky-100 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-semibold tracking-tight text-slate-900">The Family Doc</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+        <a href="start-here.html" class="hover:text-blue-900 transition">Start Here</a>
+        <a href="about.html" class="text-blue-900 font-semibold">About</a>
+        <a href="guides.html" class="hover:text-blue-900 transition">Guides</a>
+        <a href="disclaimer.html" class="hover:text-blue-900 transition">Disclaimer</a>
+        <a href="contact.html" class="hover:text-blue-900 transition">Contact</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-blue-900" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sky-100 px-6 py-4 space-y-3 text-sm font-medium text-slate-600">
+      <a href="start-here.html" class="block hover:text-blue-900">Start Here</a>
+      <a href="about.html" class="block text-blue-900 font-semibold">About</a>
+      <a href="guides.html" class="block hover:text-blue-900">Guides</a>
+      <a href="disclaimer.html" class="block hover:text-blue-900">Disclaimer</a>
+      <a href="contact.html" class="block hover:text-blue-900">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <section class="py-20 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-8">About the Physician</h1>
+
+        <div class="prose prose-slate text-slate-600 leading-relaxed space-y-6">
+          <p>
+            I'm Dr. Manuel Nunez, a board-certified family medicine physician currently serving as a military officer, with active duty service spanning over 20 years. My career has been built on delivering comprehensive primary care in high-tempo, resource-conscious environments — from deployed settings to military treatment facilities across the US.
+          </p>
+          <p>
+            Upon retirement from military service in August 2026, I am transitioning to outpatient family medicine practice in the greater Phoenix – West Valley area. I am particularly drawn to longitudinal patient relationships, preventive care, and the clinical autonomy that community-based practice offers.
+          </p>
+          <p>
+            My goal is to join a practice where I can bring the discipline, adaptability, and patient-first mindset developed through military medicine to a civilian outpatient setting — and to build something lasting for the community I call home.
+          </p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 gap-6">
+          <div class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm">
+            <h3 class="font-semibold text-slate-900 mb-3">Board Certification</h3>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li>American Board of Family Medicine</li>
+            </ul>
+          </div>
+          <div class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm">
+            <h3 class="font-semibold text-slate-900 mb-3">Medical Licensure</h3>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li>Indiana — Active</li>
+              <li>Arizona — In Progress</li>
+            </ul>
+          </div>
+          <div class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm">
+            <h3 class="font-semibold text-slate-900 mb-3">Federal</h3>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li>DEA Registration — Active</li>
+            </ul>
+          </div>
+          <div class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm">
+            <h3 class="font-semibold text-slate-900 mb-3">Education</h3>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li>MD — Uniformed Services University</li>
+              <li>Family Medicine Residency — Eglin AFB, FL</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-12 rounded-xl border border-blue-100 bg-blue-50 p-6">
+          <h3 class="font-semibold text-slate-900 mb-2">Why This Site Exists</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Throughout my career, I've seen how much confusion exists around basic health information. Patients deserve clear, honest answers — not jargon, not scare tactics, not ads disguised as advice. This site is my way of giving back: a free, trustworthy resource for anyone who wants to understand their health better.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sky-100 py-8 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400">&copy; 2026 The Family Doc. All rights reserved.</p>
+      <p class="text-xs text-slate-400">This site provides general health information only. It is not a substitute for professional medical advice.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

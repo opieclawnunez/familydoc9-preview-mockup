@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Health guides organized by topic — preventive care, heart health, diabetes, mental health, urgent care, medications, family health, nutrition, healthy aging, and preparing for your visit." />
+  <title>Health Guides — The Family Doc</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="bg-sky-50 text-slate-800 antialiased">
+
+  <nav class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur border-b border-sky-100 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-semibold tracking-tight text-slate-900">The Family Doc</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+        <a href="start-here.html" class="hover:text-blue-900 transition">Start Here</a>
+        <a href="about.html" class="hover:text-blue-900 transition">About</a>
+        <a href="guides.html" class="text-blue-900 font-semibold">Guides</a>
+        <a href="disclaimer.html" class="hover:text-blue-900 transition">Disclaimer</a>
+        <a href="contact.html" class="hover:text-blue-900 transition">Contact</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-blue-900" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sky-100 px-6 py-4 space-y-3 text-sm font-medium text-slate-600">
+      <a href="start-here.html" class="block hover:text-blue-900">Start Here</a>
+      <a href="about.html" class="block hover:text-blue-900">About</a>
+      <a href="guides.html" class="block text-blue-900 font-semibold">Guides</a>
+      <a href="disclaimer.html" class="block hover:text-blue-900">Disclaimer</a>
+      <a href="contact.html" class="block hover:text-blue-900">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <section class="py-20 px-6">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-4">Health Guides</h1>
+        <p class="text-slate-600 text-lg mb-12 max-w-2xl">Evergreen guides organized by topic. Each one is designed to be read in 5–10 minutes and gives you clear, actionable information you can use right away.</p>
+
+        <!-- Pillar 1: Preventive Care -->
+        <div id="preventive" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🛡️</span>
+            <h2 class="text-2xl font-bold text-slate-900">Preventive Care</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Screenings, vaccines, checkups, and staying ahead of problems before they start.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Your Annual Wellness Visit: What to Expect</h3>
+              <p class="text-sm text-slate-500 mb-2">A plain-language walkthrough of the annual physical — what's useful, what's optional, and how to prepare.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Adult Vaccines You Actually Need</h3>
+              <p class="text-sm text-slate-500 mb-2">Beyond flu shots: Tdap, shingles, pneumonia, and the schedule most adults don't know about.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Cancer Screenings: A Simple Timeline</h3>
+              <p class="text-sm text-slate-500 mb-2">Colon, breast, cervical, lung — when to start, how often, and what the tests actually involve.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Blood Work Decoded: What Your Labs Actually Mean</h3>
+              <p class="text-sm text-slate-500 mb-2">CBC, metabolic panel, lipids — a patient-friendly guide to the most common blood tests.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Heart & Blood Pressure -->
+        <div id="heart" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">❤️</span>
+            <h2 class="text-2xl font-bold text-slate-900">Heart & Blood Pressure</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Understanding hypertension, cholesterol, and cardiovascular risk in plain language.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Blood Pressure: The Numbers That Matter</h3>
+              <p class="text-sm text-slate-500 mb-2">What systolic and diastolic really mean, when to worry, and what you can do about it.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Cholesterol: Beyond the "Good" and "Bad"</h3>
+              <p class="text-sm text-slate-500 mb-2">What LDL, HDL, and triglycerides actually tell you — and when medication is truly needed.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">10 Small Changes That Lower Blood Pressure</h3>
+              <p class="text-sm text-slate-500 mb-2">Evidence-based lifestyle changes that actually move the needle — no fads, no gimmicks.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Diabetes & Blood Sugar -->
+        <div id="diabetes" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🩸</span>
+            <h2 class="text-2xl font-bold text-slate-900">Diabetes & Blood Sugar</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Type 2 diabetes, prediabetes, and metabolic health basics.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Prediabetes: What It Means and What to Do</h3>
+              <p class="text-sm text-slate-500 mb-2">A diagnosis of prediabetes is a warning sign — and an opportunity. Here's how to respond.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Type 2 Diabetes: A Patient's Guide to the Basics</h3>
+              <p class="text-sm text-slate-500 mb-2">Understanding A1C, blood sugar targets, medications, and daily management without overwhelm.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 4: Mental Health & Stress -->
+        <div id="mental" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🧠</span>
+            <h2 class="text-2xl font-bold text-slate-900">Mental Health & Stress</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Anxiety, depression, burnout, and when to seek help.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">When Stress Becomes Something More</h3>
+              <p class="text-sm text-slate-500 mb-2">How to tell the difference between normal stress and something that needs professional help.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Anxiety: What's Normal and What's Not</h3>
+              <p class="text-sm text-slate-500 mb-2">Understanding anxiety disorders, treatment options, and when to talk to your doctor.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 5: When to Seek Urgent Care -->
+        <div id="urgent" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🚨</span>
+            <h2 class="text-2xl font-bold text-slate-900">When to Seek Urgent Care</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Red flags, warning signs, and how to decide between ER, urgent care, or home.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">ER, Urgent Care, or Home? A Decision Guide</h3>
+              <p class="text-sm text-slate-500 mb-2">Not every symptom needs the emergency room. Here's how to triage your situation.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Fever in Adults: When to Worry</h3>
+              <p class="text-sm text-slate-500 mb-2">What temperature is actually dangerous, what to do at home, and when to call the doctor.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 6: Medications & Myths -->
+        <div id="meds" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">💊</span>
+            <h2 class="text-2xl font-bold text-slate-900">Medications & Myths</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Common medication questions, side effects, and debunking health myths.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Antibiotics: What They Do and Don't Do</h3>
+              <p class="text-sm text-slate-500 mb-2">Why your doctor won't prescribe them for a cold — and why that's actually good medicine.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">10 Health Myths Your Doctor Wishes You'd Stop Believing</h3>
+              <p class="text-sm text-slate-500 mb-2">From "starve a fever" to detox teas — what the evidence actually says.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 7: Family & Children's Health -->
+        <div id="family" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">👨‍👩‍👧‍👦</span>
+            <h2 class="text-2xl font-bold text-slate-900">Family & Children's Health</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Pediatric milestones, childhood illness, and family health planning.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Fever in Children: A Parent's Guide</h3>
+              <p class="text-sm text-slate-500 mb-2">When to treat, when to watch, and when to call the pediatrician — without panic.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Well-Child Visits: What Happens and Why They Matter</h3>
+              <p class="text-sm text-slate-500 mb-2">A parent's guide to the pediatric checkup schedule from birth to age 18.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 8: Nutrition & Weight -->
+        <div id="nutrition" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🥗</span>
+            <h2 class="text-2xl font-bold text-slate-900">Nutrition & Weight</h2>
+          </div>
+          <p class="text-slate-600 mb-4">Practical nutrition guidance without fad diets or extremes.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Nutrition Advice That Actually Sticks</h3>
+              <p class="text-sm text-slate-500 mb-2">Why diets fail and what sustainable eating patterns look like — from a doctor, not an influencer.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Understanding BMI: What It Tells You and What It Doesn't</h3>
+              <p class="text-sm text-slate-500 mb-2">A balanced look at body weight, health risk, and why the number on the scale isn't the whole story.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 9: Healthy Aging -->
+        <div id="aging" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">🧓</span>
+            <h2 class="text-2xl font-bold text-slate-900">Healthy Aging</h2>
+          </div>
+          <p class="text-slate-600 mb-4">What to expect, what to watch for, and how to stay healthy longer.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Staying Healthy After 50: A Doctor's Priorities</h3>
+              <p class="text-sm text-slate-500 mb-2">The screenings, habits, and conversations that matter most as you age.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Joint Pain and Arthritis: What Helps</h3>
+              <p class="text-sm text-slate-500 mb-2">Evidence-based approaches to managing joint pain — from exercise to medication to surgery.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar 10: Preparing for Your Visit -->
+        <div id="prepare" class="mb-12 scroll-mt-24">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="text-2xl">📋</span>
+            <h2 class="text-2xl font-bold text-slate-900">Preparing for Your Visit</h2>
+          </div>
+          <p class="text-slate-600 mb-4">How to get the most out of every doctor's appointment.</p>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">How to Prepare for a Doctor's Appointment</h3>
+              <p class="text-sm text-slate-500 mb-2">A simple checklist: what to bring, what to write down, and what questions to ask.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+            <div class="rounded-xl border border-blue-100 bg-white p-5 shadow-sm">
+              <h3 class="font-semibold text-slate-900 mb-1">Questions to Ask Your Doctor (But Never Do)</h3>
+              <p class="text-sm text-slate-500 mb-2">The most important questions patients forget to ask — and why they matter.</p>
+              <span class="text-xs text-slate-400">Coming soon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sky-100 py-8 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400">&copy; 2026 The Family Doc. All rights reserved.</p>
+      <p class="text-xs text-slate-400">This site provides general health information only. It is not a substitute for professional medical advice.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

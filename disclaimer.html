@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Medical disclaimer for The Family Doc — important information about the limitations of this health education site." />
+  <title>Disclaimer — The Family Doc</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="bg-sky-50 text-slate-800 antialiased">
+
+  <nav class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur border-b border-sky-100 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-semibold tracking-tight text-slate-900">The Family Doc</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+        <a href="start-here.html" class="hover:text-blue-900 transition">Start Here</a>
+        <a href="about.html" class="hover:text-blue-900 transition">About</a>
+        <a href="guides.html" class="hover:text-blue-900 transition">Guides</a>
+        <a href="disclaimer.html" class="text-blue-900 font-semibold">Disclaimer</a>
+        <a href="contact.html" class="hover:text-blue-900 transition">Contact</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-blue-900" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sky-100 px-6 py-4 space-y-3 text-sm font-medium text-slate-600">
+      <a href="start-here.html" class="block hover:text-blue-900">Start Here</a>
+      <a href="about.html" class="block hover:text-blue-900">About</a>
+      <a href="guides.html" class="block hover:text-blue-900">Guides</a>
+      <a href="disclaimer.html" class="block text-blue-900 font-semibold">Disclaimer</a>
+      <a href="contact.html" class="block hover:text-blue-900">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <section class="py-20 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-8">Medical Disclaimer</h1>
+
+        <div class="prose prose-slate text-slate-600 leading-relaxed space-y-6">
+          <div class="rounded-xl border border-amber-200 bg-amber-50 p-6">
+            <h2 class="text-lg font-bold text-amber-900 mb-2">⚠️ Please Read This First</h2>
+            <p class="text-amber-800 text-sm">The information on this site is for general educational purposes only. It is not intended to be, and should not be used as, a substitute for professional medical advice, diagnosis, or treatment.</p>
+          </div>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">No Doctor-Patient Relationship</h2>
+          <p>Reading content on this site does not create a doctor-patient relationship between you and Dr. Manuel Nunez. This site cannot and does not provide personalized medical advice.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Always Consult Your Own Physician</h2>
+          <p>Every person's health situation is unique. Always consult your own qualified healthcare provider with any questions you may have regarding a medical condition. Never disregard professional medical advice or delay seeking it because of something you read on this site.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Emergencies</h2>
+          <p>If you are experiencing a medical emergency, call 911 or go to your nearest emergency room immediately. This site is not equipped to handle urgent or emergency medical situations.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Accuracy of Information</h2>
+          <p>While every effort is made to provide accurate, up-to-date information, medical knowledge changes rapidly. The content on this site may not reflect the most current medical research or guidelines. Information is provided "as is" without warranties of any kind.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">No Endorsements</h2>
+          <p>This site does not recommend or endorse any specific tests, physicians, products, procedures, or opinions. Any mention of a product or service is for informational purposes only and does not constitute an endorsement.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Limitation of Liability</h2>
+          <p>In no event shall Dr. Manuel Nunez or this site be liable for any damages arising from the use of or inability to use the information provided on this site.</p>
+
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Changes to This Disclaimer</h2>
+          <p>This disclaimer may be updated from time to time. Continued use of the site after changes constitutes acceptance of the updated disclaimer.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sky-100 py-8 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400">&copy; 2026 The Family Doc. All rights reserved.</p>
+      <p class="text-xs text-slate-400">This site provides general health information only. It is not a substitute for professional medical advice.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

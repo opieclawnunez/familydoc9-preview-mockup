@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Start here — learn what The Family Doc site is for, how to use it, and find answers to common health questions." />
+  <title>Start Here — The Family Doc</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body class="bg-sky-50 text-slate-800 antialiased">
+
+  <nav class="fixed top-0 inset-x-0 bg-white/90 backdrop-blur border-b border-sky-100 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-lg font-semibold tracking-tight text-slate-900">The Family Doc</a>
+      <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+        <a href="start-here.html" class="text-blue-900 font-semibold">Start Here</a>
+        <a href="about.html" class="hover:text-blue-900 transition">About</a>
+        <a href="guides.html" class="hover:text-blue-900 transition">Guides</a>
+        <a href="disclaimer.html" class="hover:text-blue-900 transition">Disclaimer</a>
+        <a href="contact.html" class="hover:text-blue-900 transition">Contact</a>
+      </div>
+      <button id="mobile-menu-btn" class="md:hidden text-slate-600 hover:text-blue-900" aria-label="Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sky-100 px-6 py-4 space-y-3 text-sm font-medium text-slate-600">
+      <a href="start-here.html" class="block text-blue-900 font-semibold">Start Here</a>
+      <a href="about.html" class="block hover:text-blue-900">About</a>
+      <a href="guides.html" class="block hover:text-blue-900">Guides</a>
+      <a href="disclaimer.html" class="block hover:text-blue-900">Disclaimer</a>
+      <a href="contact.html" class="block hover:text-blue-900">Contact</a>
+    </div>
+  </nav>
+
+  <main class="pt-20">
+    <!-- Hero -->
+    <section class="py-20 px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 leading-tight">Start Here</h1>
+        <p class="mt-4 text-lg text-slate-600">Everything you need to know about this site — what it is, what it isn't, and how to get the most from it.</p>
+      </div>
+    </section>
+
+    <!-- FAQ-style content -->
+    <section class="py-12 px-6 bg-white">
+      <div class="max-w-3xl mx-auto space-y-10">
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">What is this site?</h2>
+          <p class="text-slate-600 leading-relaxed">This is a free, public health education site written by Dr. Manuel Nunez, a board-certified family physician. It provides clear, trustworthy health information for patients, families, and anyone who wants to understand their health better.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Is this medical advice?</h2>
+          <p class="text-slate-600 leading-relaxed">No. This site provides general health education only. It is not a substitute for a relationship with your own doctor. Always consult your personal physician for decisions about your specific health situation. If you are experiencing a medical emergency, call 911 or go to your nearest emergency room.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Who is this site for?</h2>
+          <p class="text-slate-600 leading-relaxed">Anyone who wants reliable health information written in plain language. Whether you're a patient trying to understand a diagnosis, a parent navigating a child's illness, or just someone who wants to be better informed — this site is for you.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">How do I use this site?</h2>
+          <p class="text-slate-600 leading-relaxed">Start with the <a href="guides.html" class="text-blue-900 underline hover:no-underline">Health Guides</a> section. Guides are organized by topic — pick the one that matches your question. Each guide is designed to be read in 5–10 minutes and gives you clear action steps.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">How often is new content published?</h2>
+          <p class="text-slate-600 leading-relaxed">New guides are published approximately once per month. The site is designed to be a growing library of evergreen health information — content that stays useful for months or years, not daily news.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Is this site free?</h2>
+          <p class="text-slate-600 leading-relaxed">Yes. Completely free. No ads, no subscriptions, no affiliate links, no product recommendations. This is a public service, not a business.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">Can I share these guides?</h2>
+          <p class="text-slate-600 leading-relaxed">Yes. Feel free to share any guide with family, friends, or colleagues. The more people who have access to clear health information, the better.</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900 mb-3">What if I have a specific medical question?</h2>
+          <p class="text-slate-600 leading-relaxed">This site can help you understand general health topics, but it cannot answer personal medical questions. For that, you need your own doctor. If you're looking for a family physician in the Phoenix West Valley area, you can <a href="contact.html" class="text-blue-900 underline hover:no-underline">reach out here</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick links -->
+    <section class="py-16 px-6">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-xl font-bold text-slate-900 mb-6 text-center">Where to Go Next</h2>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <a href="about.html" class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-blue-200 transition">
+            <h3 class="font-semibold text-slate-900 mb-2">About the Physician</h3>
+            <p class="text-sm text-slate-500">Learn about Dr. Nunez's background, training, and approach to patient care.</p>
+          </a>
+          <a href="guides.html" class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-blue-200 transition">
+            <h3 class="font-semibold text-slate-900 mb-2">Browse Health Guides</h3>
+            <p class="text-sm text-slate-500">Explore the 10 content pillars covering the most common health topics.</p>
+          </a>
+          <a href="disclaimer.html" class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-blue-200 transition">
+            <h3 class="font-semibold text-slate-900 mb-2">Medical Disclaimer</h3>
+            <p class="text-sm text-slate-500">Important information about what this site can and cannot do for you.</p>
+          </a>
+          <a href="contact.html" class="rounded-xl border border-blue-100 bg-white p-6 shadow-sm hover:shadow-md hover:border-blue-200 transition">
+            <h3 class="font-semibold text-slate-900 mb-2">Contact</h3>
+            <p class="text-sm text-slate-500">Get in touch with questions, feedback, or media inquiries.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sky-100 py-8 px-6">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-slate-400">&copy; 2026 The Family Doc. All rights reserved.</p>
+      <p class="text-xs text-slate-400">This site provides general health information only. It is not a substitute for professional medical advice.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
